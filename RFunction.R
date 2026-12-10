@@ -6,6 +6,7 @@ rFunction = function(
     testDropdown,
     testRadioButtons,
     testCheckbox,
+    testMultiSelection,
     testDouble,
     testUserFile,
     forceError,
@@ -18,6 +19,9 @@ rFunction = function(
   printArg("testDropdown", testDropdown)
   printArg("testRadioButtons", testRadioButtons)
   printArg("testCheckbox", testCheckbox)
+  # a list of selected values; [] arrives as list(), so use %in% or length(), not is.character()
+  logger.info("[%s]: '%s'", "testMultiSelection", paste(testMultiSelection, collapse = ", "))
+  logger.info("b selected: %s", "b" %in% testMultiSelection)
   printArg("testDouble", testDouble)
   printArg("testUserFile", testUserFile)
 

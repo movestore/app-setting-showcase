@@ -7,6 +7,7 @@
     "testDropdown": null,
     "testRadioButtons": null,
     "testCheckbox": null,
+    "testMultiSelection": ["a"],
     "testUserFile": {},
     "forceError": false
 }
