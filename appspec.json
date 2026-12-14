@@ -82,6 +82,27 @@
       "defaultValue": true
     },
     {
+      "id": "testMultiSelection",
+      "name": "Test Multi Selection",
+      "description": "Select none, one or several options.",
+      "type": "MULTI_SELECTION",
+      "defaultValue": ["a"],
+      "options": [
+        {
+          "value": "a",
+          "displayText": "Option A"
+        },
+        {
+          "value": "b",
+          "displayText": "Option B"
+        },
+        {
+          "value": "c",
+          "displayText": "Option C"
+        }
+      ]
+    },
+    {
       "id": "testUserFile",
       "name": "Test User File",
       "description": "Upload a file. The file-name is up to you. Without an upload the app uses the file it provides.",
